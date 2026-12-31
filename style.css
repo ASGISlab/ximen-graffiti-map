@@ -1,0 +1,50 @@
+:root { --ink: #1d1d1b; --muted: #63635e; --line: #dcdcd7; --bg: #f7f7f5;
+  --mural: #c2255c; --graffiti: #1864ab; --installation: #a65200; }
+* { box-sizing: border-box; }
+body { margin: 0; height: 100vh; display: grid; grid-template-columns: 380px 1fr; color: var(--ink);
+  font: 15px/1.5 "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
+aside { overflow-y: auto; background: var(--bg); border-right: 1px solid var(--line); padding: 18px; }
+h1 { font-size: 21px; margin: 0; }
+h2 { font-size: 16px; margin: 0; }
+header p, .add p, #hint { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; }
+form label { font-size: 13px; color: var(--muted); }
+.wide { grid-column: 1 / -1; }
+input[type=search], select { display: block; width: 100%; margin-top: 3px; padding: 8px; font: inherit; font-size: 15px;
+  color: var(--ink); background: #fff; border: 1px solid #b9b9b3; border-radius: 6px; }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+legend { font-size: 13px; color: var(--muted); padding: 0 0 3px; }
+form .chip { display: flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); font-size: 14px; }
+.mural { --c: var(--mural); } .graffiti { --c: var(--graffiti); } .installation { --c: var(--installation); }
+.chip input { accent-color: var(--c); }
+.check { display: flex; gap: 6px; align-items: center; }
+button { font: inherit; font-size: 13px; padding: 5px 10px; border: 1px solid #b9b9b3; border-radius: 6px; background: #fff; color: var(--ink); cursor: pointer; }
+button:hover { background: #eeeeea; }
+:focus-visible { outline: 2px solid #1864ab; outline-offset: 2px; }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+#list { list-style: none; margin: 0; padding: 0; }
+#list button { display: grid; grid-template-columns: 84px 1fr; gap: 10px; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; padding: 10px 0; }
+#list button:hover { background: #eeeeea; }
+#list img { width: 84px; height: 63px; object-fit: cover; border-radius: 4px; background: var(--line); }
+#list b { display: block; font-size: 14px; line-height: 1.35; overflow-wrap: anywhere; }
+#list small { color: var(--muted); }
+#list .empty { padding: 20px 0; color: var(--muted); }
+.type { color: var(--c); font-weight: 700; }
+.notice { margin: 0 0 12px; padding: 8px 10px; background: #fff3cf; border-radius: 6px; font-size: 13px; }
+.add { margin-top: 20px; } .add input { margin-top: 8px; max-width: 100%; font: inherit; font-size: 13px; }
+#map { height: 100%; }
+.pin { width: 18px; height: 18px; border-radius: 50%; background: var(--c); border: 3px solid #fff; box-shadow: 0 1px 4px #0008; }
+.pin.rejected { background: #8b8b85; }
+.group { display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: #fff; border: 2px solid #fff; font: 700 13px/1 system-ui; box-shadow: 0 1px 4px #0008; }
+.popup img { display: block; width: 100%; height: 220px; object-fit: contain; background: #eee; border-radius: 4px; }
+.popup h3 { margin: 8px 0 2px; font-size: 15px; overflow-wrap: anywhere; }
+.popup p { margin: 4px 0; overflow-wrap: anywhere; }
+.popup .credit { color: var(--muted); font-size: 12px; }
+@media (max-width: 760px) {
+  body { height: auto; grid-template-columns: 1fr; }
+  #map { height: 55vh; order: -1; }
+  .popup img { height: 130px; }
+  aside { border-right: 0; overflow: visible; }
+}
+.source { display: flex; align-items: center; gap: 8px; margin: 20px 0 0; color: var(--muted); font-size: 12px; }
+.source img { height: 28px; width: auto; flex: none; }

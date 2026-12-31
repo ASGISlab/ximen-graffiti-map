@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西門町塗鴉街電子地圖</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <header>
+    <h1>西門町塗鴉街電子地圖</h1>
+    <p>武昌街二段120巷與電影主題公園周邊</p>
+  </header>
+
+  <form id="filters">
+    <label class="wide">關鍵字
+      <input id="q" type="search" placeholder="標題、說明、作者">
+    </label>
+    <fieldset class="wide">
+      <legend>類型</legend>
+      <label class="chip mural"><input type="checkbox" name="type" value="mural" checked>壁畫</label>
+      <label class="chip graffiti"><input type="checkbox" name="type" value="graffiti" checked>塗鴉</label>
+      <label class="chip installation"><input type="checkbox" name="type" value="installation" checked>裝置</label>
+    </fieldset>
+    <label class="wide">影像來源
+      <select id="source"><option value="">全部</option><option value="mapillary">Mapillary 街景</option><option value="mine">自己的照片</option></select>
+    </label>
+    <label>拍攝年份
+      <select id="year"><option value="">全部</option></select>
+    </label>
+    <label>查詢範圍
+      <select id="radius">
+        <option value="">不限</option><option value="25">25 公尺</option>
+        <option value="50">50 公尺</option><option value="100">100 公尺</option>
+      </select>
+    </label>
+    <p id="hint" class="wide" hidden>點一下地圖設定查詢中心。</p>
+    <label class="wide check"><input id="unverified" type="checkbox">也顯示複核後排除的模型誤判</label>
+  </form>
+
+  <p id="noMapillary" class="notice" hidden>尚未載入 Mapillary 街景，請依 README.md 設定 token 並抓取影像。</p>
+  <div class="bar">
+    <strong id="count" role="status"></strong>
+    <span>
+      <button type="button" id="csv">匯出 CSV</button>
+      <button type="button" id="geojson">匯出 GeoJSON</button>
+    </span>
+  </div>
+  <ul id="list"></ul>
+
+  <section class="add">
+    <h2>加入自己拍的照片</h2>
+    <p>自動辨識作品類型並讀取照片的 GPS 座標。照片只在這個瀏覽器處理，不會上傳。</p>
+    <input id="photo" type="file" accept="image/*" multiple aria-label="選擇照片">
+    <p id="photoStatus" role="status"></p>
+  </section>
+
+  <p class="source"><a href="https://www.mapillary.com/" target="_blank" rel="noopener"><img src="mapillary-logo.svg" alt="Mapillary"></a>
+    <span>街景影像由 Mapillary 貢獻者拍攝，採 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> 授權，經裁切與投影轉換。</span></p>
+</aside>
+<main id="map" aria-label="地圖"></main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

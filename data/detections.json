@@ -1,0 +1,5286 @@
+{
+ "model": "Xenova/clip-vit-base-patch32",
+ "threshold": 0.5,
+ "run_at": "2026-12-31T01:14:50.160Z",
+ "items": [
+  {
+   "id": "mapillary-1004563313283176",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.69,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.119
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.343
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.517
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.69
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1099890293837027",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.986,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.986
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.971
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.981
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.183
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1103811823433564",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.994,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.791
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.943
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.994
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.142
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1110819819394705",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.196,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "installation",
+     "confidence": 0.008
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.196
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.002
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.065
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1124427602624197",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.077,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.077
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.039
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.042
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.045
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1126357721212092",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.965,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.592
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.267
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.965
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.18
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1163676627404225",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.964,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.964
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.906
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.952
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.091
+    }
+   ]
+  },
+  {
+   "id": "mapillary-117214957058439",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.972,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.161
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.972
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.954
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.831
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1187683401683321",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.482,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.482
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.19
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.322
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.184
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1192121694535337",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.553,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.553
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.77
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.32
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.558
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1192305707886838",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.353,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.16
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.353
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.085
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.193
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1193821451037762",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.537,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.285
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.051
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.169
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.537
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1194355224332206",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.972,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.029
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.577
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.928
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.972
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1247215245731014",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.964,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.056
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.63
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.964
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.413
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1295936931581216",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.227,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.134
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.08
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.1
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.227
+    }
+   ]
+  },
+  {
+   "id": "mapillary-129959005785759",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.476,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.028
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.476
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.14
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.347
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1370884776619065",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.277,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.21
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.17
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.277
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.098
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1373097736422520",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.369,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.039
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.237
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.369
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.086
+    }
+   ]
+  },
+  {
+   "id": "mapillary-138738378228197",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.608,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.081
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.608
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.05
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.172
+    }
+   ]
+  },
+  {
+   "id": "mapillary-139370971501729",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.702,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.067
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.062
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.079
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.702
+    }
+   ]
+  },
+  {
+   "id": "mapillary-141307718006168",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.141,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.111
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.001
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.014
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.141
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1420137751695752",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.338,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.096
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.025
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.338
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.296
+    }
+   ]
+  },
+  {
+   "id": "mapillary-142964814512400",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.263,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.074
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.151
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.263
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.205
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1430778037291706",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.992,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.883
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.529
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.898
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.992
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1439699253039792",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.898,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.137
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.898
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.399
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.196
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1442188192791003",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.164,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.012
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.063
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.164
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.119
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1447160945628340",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.883,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.541
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.864
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.883
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.504
+    }
+   ]
+  },
+  {
+   "id": "mapillary-147696214026870",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.99,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.502
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.99
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.489
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.185
+    }
+   ]
+  },
+  {
+   "id": "mapillary-147832030628798",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.516,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.257
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.094
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.245
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.516
+    }
+   ]
+  },
+  {
+   "id": "mapillary-151600613631290",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.253,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.006
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.253
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.141
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.124
+    }
+   ]
+  },
+  {
+   "id": "mapillary-153847836746414",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.618,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.075
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.2
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.618
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.376
+    }
+   ]
+  },
+  {
+   "id": "mapillary-155104536570523",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.169,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.091
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.169
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.049
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.047
+    }
+   ]
+  },
+  {
+   "id": "mapillary-160488199326499",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.225,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.033
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.225
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.058
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.035
+    }
+   ]
+  },
+  {
+   "id": "mapillary-161238779255982",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.991,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.946
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.991
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.953
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.59
+    }
+   ]
+  },
+  {
+   "id": "mapillary-162700995794298",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.389,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.289
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.172
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.064
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.389
+    }
+   ]
+  },
+  {
+   "id": "mapillary-164985972143820",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.578,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.578
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.557
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.134
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.702
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1682957762435980",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.058,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.049
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.037
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.058
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.055
+    }
+   ]
+  },
+  {
+   "id": "mapillary-171976508158785",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.936,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.936
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.723
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.315
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.247
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1721928644658682",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.249,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.1
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.249
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.085
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.143
+    }
+   ]
+  },
+  {
+   "id": "mapillary-172882511279471",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.741,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.063
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.741
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.032
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.002
+    }
+   ]
+  },
+  {
+   "id": "mapillary-173759297979072",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.699,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.012
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.699
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.28
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.117
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1761256050728389",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.453,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.092
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.322
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.453
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.017
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1878573882324470",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.976,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.398
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.976
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.668
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.754
+    }
+   ]
+  },
+  {
+   "id": "mapillary-1924464004367689",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.543,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.037
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.244
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.221
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.543
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2050792831730435",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.997,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.95
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.955
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.997
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.99
+    }
+   ]
+  },
+  {
+   "id": "mapillary-206437314366684",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.277,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.026
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.277
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.039
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.01
+    }
+   ]
+  },
+  {
+   "id": "mapillary-210227617274504",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.128,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.09
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.014
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.128
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.031
+    }
+   ]
+  },
+  {
+   "id": "mapillary-212183607037952",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.364,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.054
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.01
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.102
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.364
+    }
+   ]
+  },
+  {
+   "id": "mapillary-213385766901128",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.988,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.923
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.965
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.956
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.988
+    }
+   ]
+  },
+  {
+   "id": "mapillary-213996370151942",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.881,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.112
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.165
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.784
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.881
+    }
+   ]
+  },
+  {
+   "id": "mapillary-215511396652512",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.994,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.962
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.994
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.987
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.934
+    }
+   ]
+  },
+  {
+   "id": "mapillary-216392226537599",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.734,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.136
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.734
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.101
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.533
+    }
+   ]
+  },
+  {
+   "id": "mapillary-216613053598682",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.925,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.925
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.023
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.048
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.556
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2212255718909138",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.985,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.099
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.985
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.539
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.115
+    }
+   ]
+  },
+  {
+   "id": "mapillary-222635176302392",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.953,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.284
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.143
+    },
+    {
+     "view": 180,
+     "type": "installation",
+     "confidence": 0.744
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.953
+    }
+   ]
+  },
+  {
+   "id": "mapillary-237972391352536",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.428,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.31
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.284
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.097
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.428
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2402829809860824",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.722,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.035
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.362
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.24
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.722
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2565992750373056",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.337,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.055
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.337
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.052
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.333
+    }
+   ]
+  },
+  {
+   "id": "mapillary-257286782765652",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.544,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.022
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.356
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.531
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.544
+    }
+   ]
+  },
+  {
+   "id": "mapillary-257739585747442",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.557,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.557
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.172
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.276
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.218
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2583644625271336",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.543,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.543
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.239
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.358
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.644
+    }
+   ]
+  },
+  {
+   "id": "mapillary-268925758307330",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.068,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.04
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.052
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.016
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.068
+    }
+   ]
+  },
+  {
+   "id": "mapillary-275691380904926",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.927,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.562
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.927
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.648
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.218
+    }
+   ]
+  },
+  {
+   "id": "mapillary-278876113962417",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.811,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.082
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.272
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.701
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.811
+    }
+   ]
+  },
+  {
+   "id": "mapillary-282156473561497",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.549,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.044
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.549
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.315
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.363
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2839815882907357",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.421,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.212
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.421
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.063
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.139
+    }
+   ]
+  },
+  {
+   "id": "mapillary-288236989445311",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.24,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.172
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.231
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.225
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.24
+    }
+   ]
+  },
+  {
+   "id": "mapillary-288434496285173",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.955,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.693
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.955
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.236
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.65
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2884708625108895",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.965,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.903
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.965
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.751
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.955
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2887750224822105",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.351,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.269
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.029
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.351
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.265
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2898044617183085",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.555,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.555
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.284
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.255
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.27
+    }
+   ]
+  },
+  {
+   "id": "mapillary-290926505982222",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.97,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.008
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.919
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.97
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.176
+    }
+   ]
+  },
+  {
+   "id": "mapillary-291286589267309",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.437,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.196
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.437
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.03
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.043
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2939886156332637",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.729,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.342
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.729
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.525
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.684
+    }
+   ]
+  },
+  {
+   "id": "mapillary-295924365532006",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.847,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.809
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.268
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.847
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.58
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2964413780495730",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.074,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.006
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.018
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.027
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.074
+    }
+   ]
+  },
+  {
+   "id": "mapillary-2968072860178920",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.994,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.639
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.888
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.994
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.551
+    }
+   ]
+  },
+  {
+   "id": "mapillary-297420425267868",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.954,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.515
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.954
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.758
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.946
+    }
+   ]
+  },
+  {
+   "id": "mapillary-297484928550273",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.334,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.088
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.334
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.083
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.164
+    }
+   ]
+  },
+  {
+   "id": "mapillary-298733768484041",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.975,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.975
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.199
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.281
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.805
+    }
+   ]
+  },
+  {
+   "id": "mapillary-299649031768594",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.988,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.988
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.44
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.937
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.954
+    }
+   ]
+  },
+  {
+   "id": "mapillary-300812791549993",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.97,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.84
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.95
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.97
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.924
+    }
+   ]
+  },
+  {
+   "id": "mapillary-301036348183758",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.982,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.742
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.867
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.982
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.115
+    }
+   ]
+  },
+  {
+   "id": "mapillary-301404041648755",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.845,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.845
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.611
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.275
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.103
+    }
+   ]
+  },
+  {
+   "id": "mapillary-302999401328440",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.279,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.021
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.279
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.024
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.136
+    }
+   ]
+  },
+  {
+   "id": "mapillary-303670914619775",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.893,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.03
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.893
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.184
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.077
+    }
+   ]
+  },
+  {
+   "id": "mapillary-305734024491907",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.934,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.52
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.187
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.934
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.458
+    }
+   ]
+  },
+  {
+   "id": "mapillary-307161984136619",
+   "is_art": false,
+   "type": "installation",
+   "confidence": 0.076,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.037
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.022
+    },
+    {
+     "view": "center",
+     "type": "installation",
+     "confidence": 0.076
+    },
+    {
+     "view": "right",
+     "type": "installation",
+     "confidence": 0.032
+    }
+   ]
+  },
+  {
+   "id": "mapillary-310219347250408",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.982,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.978
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.982
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.971
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.043
+    }
+   ]
+  },
+  {
+   "id": "mapillary-3105560343006068",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.149,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.039
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.149
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.01
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.095
+    }
+   ]
+  },
+  {
+   "id": "mapillary-311963123640764",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.514,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.051
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.514
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.021
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.022
+    }
+   ]
+  },
+  {
+   "id": "mapillary-317615353069213",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.992,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.804
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.992
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.85
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.534
+    }
+   ]
+  },
+  {
+   "id": "mapillary-318060329969081",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.289,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.053
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.005
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.081
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.289
+    }
+   ]
+  },
+  {
+   "id": "mapillary-321535912660603",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.22,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.045
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.097
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.22
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.184
+    }
+   ]
+  },
+  {
+   "id": "mapillary-322416439305635",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.98,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.317
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.98
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.214
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.266
+    }
+   ]
+  },
+  {
+   "id": "mapillary-326428398824809",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.628,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.016
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.521
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.628
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.39
+    }
+   ]
+  },
+  {
+   "id": "mapillary-328408271996056",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.215,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.09
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.117
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.215
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.154
+    }
+   ]
+  },
+  {
+   "id": "mapillary-3430366193732111",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.491,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.193
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.491
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.189
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.173
+    }
+   ]
+  },
+  {
+   "id": "mapillary-369337544497722",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.887,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.887
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.107
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.585
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.782
+    }
+   ]
+  },
+  {
+   "id": "mapillary-372882377318620",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.992,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.022
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.963
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.992
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.26
+    }
+   ]
+  },
+  {
+   "id": "mapillary-372940510667532",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.543,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.285
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.164
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.543
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.136
+    }
+   ]
+  },
+  {
+   "id": "mapillary-3767968479965964",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.335,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.177
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.335
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.311
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.156
+    }
+   ]
+  },
+  {
+   "id": "mapillary-3781147722013615",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.964,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.618
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.964
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.424
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.784
+    }
+   ]
+  },
+  {
+   "id": "mapillary-3868163203277478",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.36,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.36
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.232
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.23
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.095
+    }
+   ]
+  },
+  {
+   "id": "mapillary-3873475979426289",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.571,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.098
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.571
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.166
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.104
+    }
+   ]
+  },
+  {
+   "id": "mapillary-3917813674923118",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.879,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.303
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.146
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.112
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.879
+    }
+   ]
+  },
+  {
+   "id": "mapillary-4102407939838148",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.947,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.438
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.947
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.052
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.103
+    }
+   ]
+  },
+  {
+   "id": "mapillary-4104601159636141",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.978,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.83
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.744
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.869
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.978
+    }
+   ]
+  },
+  {
+   "id": "mapillary-4220323284699843",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.713,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.157
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.713
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.259
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.288
+    }
+   ]
+  },
+  {
+   "id": "mapillary-443585940072727",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.146,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.075
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.054
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.022
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.146
+    }
+   ]
+  },
+  {
+   "id": "mapillary-447858752950010",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.973,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.069
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.973
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.9
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.761
+    }
+   ]
+  },
+  {
+   "id": "mapillary-451794075886714",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.341,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.247
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.341
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.274
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.199
+    }
+   ]
+  },
+  {
+   "id": "mapillary-454174462317677",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.363,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.109
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.075
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.093
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.363
+    }
+   ]
+  },
+  {
+   "id": "mapillary-457028012196282",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.977,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.037
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.224
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.977
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.109
+    }
+   ]
+  },
+  {
+   "id": "mapillary-457775781976251",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.898,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.1
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.353
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.898
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.247
+    }
+   ]
+  },
+  {
+   "id": "mapillary-458625408774311",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.919,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.919
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.168
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.859
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.178
+    }
+   ]
+  },
+  {
+   "id": "mapillary-459113068528046",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.987,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.987
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.919
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.967
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.95
+    }
+   ]
+  },
+  {
+   "id": "mapillary-459857355086508",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.934,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.538
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.722
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.519
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.934
+    }
+   ]
+  },
+  {
+   "id": "mapillary-464390128175754",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.239,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.239
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.01
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.001
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.169
+    }
+   ]
+  },
+  {
+   "id": "mapillary-464491901552819",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.575,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "installation",
+     "confidence": 0.002
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.345
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.575
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.097
+    }
+   ]
+  },
+  {
+   "id": "mapillary-471341540853159",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.968,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.319
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.968
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.362
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.09
+    }
+   ]
+  },
+  {
+   "id": "mapillary-473987930584300",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.954,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.954
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.312
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.276
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.115
+    }
+   ]
+  },
+  {
+   "id": "mapillary-475899940293872",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.964,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.051
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.054
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.058
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.964
+    }
+   ]
+  },
+  {
+   "id": "mapillary-475941773634346",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.638,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.245
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.162
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.361
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.638
+    }
+   ]
+  },
+  {
+   "id": "mapillary-477149003491105",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.755,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.114
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.755
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.075
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.099
+    }
+   ]
+  },
+  {
+   "id": "mapillary-477590966883845",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.996,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.455
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.996
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.972
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.19
+    }
+   ]
+  },
+  {
+   "id": "mapillary-480111910082593",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.426,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.066
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.002
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.009
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.426
+    }
+   ]
+  },
+  {
+   "id": "mapillary-481487579660722",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.487,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.103
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.487
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.266
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.36
+    }
+   ]
+  },
+  {
+   "id": "mapillary-481829359676166",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.364,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.364
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.162
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.015
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.034
+    }
+   ]
+  },
+  {
+   "id": "mapillary-482040589653299",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.996,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.98
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.995
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.996
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.974
+    }
+   ]
+  },
+  {
+   "id": "mapillary-484690362866736",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.377,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.377
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.139
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.122
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.16
+    }
+   ]
+  },
+  {
+   "id": "mapillary-490026412208925",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.38,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.112
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.199
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.231
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.38
+    }
+   ]
+  },
+  {
+   "id": "mapillary-490117709069223",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.233,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.233
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.17
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.134
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.109
+    }
+   ]
+  },
+  {
+   "id": "mapillary-490232935514790",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.165,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.025
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.063
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.108
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.165
+    }
+   ]
+  },
+  {
+   "id": "mapillary-497612327954268",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.913,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.019
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.913
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.01
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.091
+    }
+   ]
+  },
+  {
+   "id": "mapillary-507907826923262",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.477,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.055
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.308
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.246
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.477
+    }
+   ]
+  },
+  {
+   "id": "mapillary-511796993172101",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.906,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.004
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.066
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.906
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.444
+    }
+   ]
+  },
+  {
+   "id": "mapillary-515940779759642",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.322,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.175
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.322
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.094
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.289
+    }
+   ]
+  },
+  {
+   "id": "mapillary-520777692270878",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.742,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.062
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.004
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.339
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.742
+    }
+   ]
+  },
+  {
+   "id": "mapillary-526601861830298",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.609,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.609
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.165
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.243
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.074
+    }
+   ]
+  },
+  {
+   "id": "mapillary-533948137595332",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.89,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.89
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.439
+    },
+    {
+     "view": 180,
+     "type": "installation",
+     "confidence": 0.268
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.759
+    }
+   ]
+  },
+  {
+   "id": "mapillary-5433807986690822",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.995,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.071
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.954
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.995
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.172
+    }
+   ]
+  },
+  {
+   "id": "mapillary-548547252793169",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.984,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.055
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.117
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.984
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.387
+    }
+   ]
+  },
+  {
+   "id": "mapillary-576294950429823",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.609,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.052
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.609
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.331
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.494
+    }
+   ]
+  },
+  {
+   "id": "mapillary-580568253334595",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.083,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.06
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.083
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.08
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.066
+    }
+   ]
+  },
+  {
+   "id": "mapillary-588847015841062",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.703,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.169
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.185
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.703
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.447
+    }
+   ]
+  },
+  {
+   "id": "mapillary-590459560141489",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.451,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.21
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.074
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.032
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.451
+    }
+   ]
+  },
+  {
+   "id": "mapillary-597351712962926",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.75,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.75
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.505
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.055
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.054
+    }
+   ]
+  },
+  {
+   "id": "mapillary-621108685489972",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.657,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.584
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.657
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.292
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.403
+    }
+   ]
+  },
+  {
+   "id": "mapillary-736594663694650",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.202,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.143
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.114
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.052
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.202
+    }
+   ]
+  },
+  {
+   "id": "mapillary-753149152031488",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.974,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.974
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.961
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.411
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.674
+    }
+   ]
+  },
+  {
+   "id": "mapillary-762987227914752",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.382,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.08
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.069
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.253
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.382
+    }
+   ]
+  },
+  {
+   "id": "mapillary-766329080746727",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.53,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.119
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.232
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.091
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.53
+    }
+   ]
+  },
+  {
+   "id": "mapillary-768915683769192",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.351,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.055
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.351
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.119
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.194
+    }
+   ]
+  },
+  {
+   "id": "mapillary-777270776289818",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.951,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.157
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.333
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.078
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.951
+    }
+   ]
+  },
+  {
+   "id": "mapillary-778640979522782",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.428,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.222
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.24
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.363
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.428
+    }
+   ]
+  },
+  {
+   "id": "mapillary-779752756014034",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.036,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.004
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.036
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.003
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.035
+    }
+   ]
+  },
+  {
+   "id": "mapillary-784332402217479",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.929,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.929
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.65
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.299
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.341
+    }
+   ]
+  },
+  {
+   "id": "mapillary-784835942149170",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.247,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.115
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.011
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.228
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.247
+    }
+   ]
+  },
+  {
+   "id": "mapillary-786349118681790",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.168,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.117
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.145
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.168
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.133
+    }
+   ]
+  },
+  {
+   "id": "mapillary-792157091729522",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.207,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.108
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.207
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.081
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.104
+    }
+   ]
+  },
+  {
+   "id": "mapillary-792357278082114",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.291,
+   "part": "full",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.291
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.055
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.048
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.275
+    }
+   ]
+  },
+  {
+   "id": "mapillary-792908264945346",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.713,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.171
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.415
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.713
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.149
+    }
+   ]
+  },
+  {
+   "id": "mapillary-797776614498201",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.51,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.144
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.51
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.123
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.051
+    }
+   ]
+  },
+  {
+   "id": "mapillary-816540312572761",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.245,
+   "yaw": 0,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.245
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.081
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.131
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.148
+    }
+   ]
+  },
+  {
+   "id": "mapillary-822459988365552",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.486,
+   "part": "center",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.151
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.091
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.486
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.026
+    }
+   ]
+  },
+  {
+   "id": "mapillary-825630478036599",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.983,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.93
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.936
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.983
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.393
+    }
+   ]
+  },
+  {
+   "id": "mapillary-826560504877247",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.978,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.01
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.891
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.978
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.968
+    }
+   ]
+  },
+  {
+   "id": "mapillary-850416069151150",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.991,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.604
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.991
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.108
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.043
+    }
+   ]
+  },
+  {
+   "id": "mapillary-852816161976113",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.3,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.095
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.3
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.05
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.155
+    }
+   ]
+  },
+  {
+   "id": "mapillary-861203851129704",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.982,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.163
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.982
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.812
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.753
+    }
+   ]
+  },
+  {
+   "id": "mapillary-873418293213275",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.963,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.01
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.96
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.963
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.097
+    }
+   ]
+  },
+  {
+   "id": "mapillary-899570597273495",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.295,
+   "yaw": 90,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.216
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.295
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.039
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.076
+    }
+   ]
+  },
+  {
+   "id": "mapillary-903615025203987",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.387,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.057
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.377
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.387
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.113
+    }
+   ]
+  },
+  {
+   "id": "mapillary-905373966907531",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.907,
+   "yaw": 270,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.113
+    },
+    {
+     "view": 90,
+     "type": "graffiti",
+     "confidence": 0.856
+    },
+    {
+     "view": 180,
+     "type": "installation",
+     "confidence": 0.016
+    },
+    {
+     "view": 270,
+     "type": "mural",
+     "confidence": 0.907
+    }
+   ]
+  },
+  {
+   "id": "mapillary-914898546013812",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.631,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.132
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.631
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.122
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.174
+    }
+   ]
+  },
+  {
+   "id": "mapillary-918794912299247",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.311,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.038
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.045
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.099
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.311
+    }
+   ]
+  },
+  {
+   "id": "mapillary-927149387831372",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.212,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.044
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.146
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.112
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.212
+    }
+   ]
+  },
+  {
+   "id": "mapillary-928730877916535",
+   "is_art": false,
+   "type": "mural",
+   "confidence": 0.2,
+   "part": "right",
+   "views": [
+    {
+     "view": "full",
+     "type": "mural",
+     "confidence": 0.01
+    },
+    {
+     "view": "left",
+     "type": "mural",
+     "confidence": 0.049
+    },
+    {
+     "view": "center",
+     "type": "mural",
+     "confidence": 0.018
+    },
+    {
+     "view": "right",
+     "type": "mural",
+     "confidence": 0.2
+    }
+   ]
+  },
+  {
+   "id": "mapillary-934462530672762",
+   "is_art": false,
+   "type": "graffiti",
+   "confidence": 0.412,
+   "part": "left",
+   "views": [
+    {
+     "view": "full",
+     "type": "graffiti",
+     "confidence": 0.012
+    },
+    {
+     "view": "left",
+     "type": "graffiti",
+     "confidence": 0.412
+    },
+    {
+     "view": "center",
+     "type": "graffiti",
+     "confidence": 0.307
+    },
+    {
+     "view": "right",
+     "type": "graffiti",
+     "confidence": 0.114
+    }
+   ]
+  },
+  {
+   "id": "mapillary-949756935778829",
+   "is_art": true,
+   "type": "mural",
+   "confidence": 0.956,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "graffiti",
+     "confidence": 0.353
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.112
+    },
+    {
+     "view": 180,
+     "type": "mural",
+     "confidence": 0.956
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.729
+    }
+   ]
+  },
+  {
+   "id": "mapillary-960059968140198",
+   "is_art": true,
+   "type": "graffiti",
+   "confidence": 0.988,
+   "yaw": 180,
+   "views": [
+    {
+     "view": 0,
+     "type": "mural",
+     "confidence": 0.112
+    },
+    {
+     "view": 90,
+     "type": "mural",
+     "confidence": 0.654
+    },
+    {
+     "view": 180,
+     "type": "graffiti",
+     "confidence": 0.988
+    },
+    {
+     "view": 270,
+     "type": "graffiti",
+     "confidence": 0.934
+    }
+   ]
+  }
+ ],
+ "failed": []
+}
